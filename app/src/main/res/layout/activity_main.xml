@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etTutar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tutar"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/etAciklama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Açıklama" />
+
+    <RadioGroup
+        android:id="@+id/rgTur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rbGelir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gelir" />
+
+        <RadioButton
+            android:id="@+id/rbGider"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gider" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnKaydet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:onClick="buClickKaydet"
+        android:text="Kaydet" />
+
+    <Button
+        android:id="@+id/btnListele"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:onClick="buClickGoster"
+        android:text="Hareketleri Göster" />
+
+    <TextView
+        android:id="@+id/tvToplam"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Toplam Bakiye: 0"
+        android:textSize="18sp"
+        android:paddingTop="8dp" />
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>
